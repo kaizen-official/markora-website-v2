@@ -1,0 +1,21 @@
+{
+  "name": "Markora",
+  "short_name": "Markora",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "290x175",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#203A63",
+  "background_color": "#F6F0E2",
+  "display": "standalone"
+}

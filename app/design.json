@@ -1,0 +1,42 @@
+{
+  "brand": {
+    "name": "Markora",
+    "website": "markora.com.au",
+    "email": "hello@markora.com.au"
+  },
+  "brand_identity": {
+    "slogan": "Build Your Market.",
+    "taglines": [
+      "Own your student pipeline.",
+      "Build direct relationships.",
+      "Grow without intermediaries."
+    ],
+    "brand_personality": [
+      "Professional",
+      "Transparent",
+      "Trustworthy",
+      "Modern",
+      "Empowering"
+    ],
+    "brand_voice": "Clear, confident, and transparent — expert + educator + partner."
+  },
+  "introduction": "MARKORA helps education providers across Australia build direct student acquisition systems through ethical, data-driven marketing, branding, and digital growth.",
+  "logo": {
+    "icon": "/icon.png",
+    "wordmark": "/logo.png"
+  },
+  "color_palette": {
+    "primary_colors": [
+      { "name": "Horizon", "hex": "#203A63" },
+      { "name": "Oceanic", "hex": "#081832" },
+      { "name": "Tailwind", "hex": "#D4B15A" },
+      { "name": "Blackout", "hex": "#F6F0E2" },
+      { "name": "Stone", "hex": "#B6BFCC" },
+      { "name": "Light Grey", "hex": "#E2E7EA" }
+    ]
+  },
+  "typography": {
+    "primary": { "font": "Archivo", "usage": "Headlines and high-impact statements" },
+    "secondary": { "font": "Roboto", "usage": "Body text, navigation, UI" }
+  }
+}
