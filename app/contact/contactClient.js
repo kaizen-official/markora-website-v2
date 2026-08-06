@@ -57,12 +57,12 @@ function ContactPage() {
         setShowThankYou(true);
       } else {
         console.error('Form submission failed:', result.error);
-        setErrorMessage('Failed to submit your enquiry. Please try again or email hello@markora.com.au.');
+        setErrorMessage('Failed to submit your enquiry. Please try again or email support@markora.com.au.');
         setShowError(true);
       }
     } catch (error) {
       console.error('Form submission error:', error);
-      setErrorMessage('Something went wrong. Please try again or email hello@markora.com.au.');
+      setErrorMessage('Something went wrong. Please try again or email support@markora.com.au.');
       setShowError(true);
     } finally {
       setIsSubmitting(false);
@@ -226,8 +226,8 @@ function ContactPage() {
                 <div className='mt-8 text-center pt-8 border-t border-light-grey'>
                   <p className='text-muted-foreground'>
                     Prefer email? Reach us at{' '}
-                    <a href='mailto:hello@markora.com.au' className='text-horizon font-semibold hover:underline'>
-                      hello@markora.com.au
+                    <a href='mailto:support@markora.com.au' className='text-horizon font-semibold hover:underline'>
+                      support@markora.com.au
                     </a>
                   </p>
                 </div>
@@ -300,8 +300,8 @@ function ContactPage() {
                     <IconMail size={24} className='text-horizon shrink-0' />
                     <div>
                       <p className='font-semibold text-oceanic'>Email</p>
-                      <a href='mailto:hello@markora.com.au' className='text-horizon hover:underline'>
-                        hello@markora.com.au
+                      <a href='mailto:support@markora.com.au' className='text-horizon hover:underline'>
+                        support@markora.com.au
                       </a>
                     </div>
                   </div>
@@ -326,7 +326,7 @@ function ContactPage() {
                 Serving education providers across Australia
               </h2>
               <p className='text-lg text-blackout/75 max-w-xl'>
-                From universities and colleges to RTOs and training organisations — we partner with institutions ready to build direct student pipelines.
+                From universities and colleges to RTOs and training organisations: we partner with institutions ready to build direct student pipelines.
               </p>
             </div>
           </div>
@@ -368,8 +368,8 @@ function ContactPage() {
 
               <div className='bg-light-grey/50 rounded-lg p-4'>
                 <p className='text-sm text-muted-foreground mb-2'>Questions in the meantime?</p>
-                <a href='mailto:hello@markora.com.au' className='text-horizon font-semibold hover:underline text-lg'>
-                  hello@markora.com.au
+                <a href='mailto:support@markora.com.au' className='text-horizon font-semibold hover:underline text-lg'>
+                  support@markora.com.au
                 </a>
               </div>
             </motion.div>

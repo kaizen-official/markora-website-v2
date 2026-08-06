@@ -13,8 +13,8 @@ function Services() {
       src: "/hero-1.jpg",
       text: "Student Acquisition",
       description:
-        "Direct enquiry systems tailored to your courses, intake cycles, and target markets — built to convert interest into qualified leads.",
-      link: "/services",
+        "Direct enquiry systems tailored to your courses, intake cycles, and target markets.",
+      link: "/services#student-acquisition",
       alt: "Student acquisition marketing for education providers",
       code: "01",
     },
@@ -22,8 +22,8 @@ function Services() {
       src: "/hero-2.jpg",
       text: "Brand Strategy",
       description:
-        "Position your institution with clarity and credibility — messaging, identity, and narrative that resonates with prospective students.",
-      link: "/services",
+        "Position your institution with clarity and credibility that resonates with prospective students.",
+      link: "/services#brand-strategy",
       alt: "Brand strategy for universities and colleges",
       code: "02",
     },
@@ -31,8 +31,8 @@ function Services() {
       src: "/hero-3.jpg",
       text: "Digital Growth",
       description:
-        "Search, social, and content channels that drive sustained visibility and measurable enquiry volume for your institution.",
-      link: "/services",
+        "Search, social, and content channels that drive sustained visibility and measurable enquiries.",
+      link: "/services#digital-growth",
       alt: "Digital growth marketing for education",
       code: "03",
     },
@@ -40,8 +40,8 @@ function Services() {
       src: "/hero-4.jpg",
       text: "Institutional Partnerships",
       description:
-        "Collaborative growth models that align with your enrolment goals — transparent, ethical, and designed for the long term.",
-      link: "/contact",
+        "Collaborative growth models aligned to your enrolment goals, transparent and ethical.",
+      link: "/services#partnerships",
       alt: "Institutional partnership marketing",
       code: "04",
     },
@@ -80,8 +80,8 @@ function Services() {
           transition={{ duration: 0.6, delay: 0.5 }}
           className="text-muted-foreground text-lg max-w-xl mb-12 leading-relaxed px-4 sm:px-6 lg:px-8"
         >
-          Growth marketing capabilities for universities, colleges, RTOs, and training
-          organisations — designed to build direct student pipelines you own.
+          Growth marketing for universities, colleges, RTOs, and training organisations.
+          Built to create student pipelines you own.
         </motion.p>
       </div>
 

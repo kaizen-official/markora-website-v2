@@ -93,12 +93,11 @@ function ContactForm() {
             className="text-blackout"
           >
             <h2 className="text-4xl md:text-5xl font-bold mb-6 leading-tight">
-              Ready to build your market?
+              Book a strategy call
             </h2>
             <p className="text-lg text-blackout/75 mb-8 leading-relaxed">
-              Book a discovery call with our team. We work with education providers across
-              Australia to design ethical, direct student acquisition strategies tailored to
-              your institution.
+              Tell us about your institution. We will help you design an ethical, direct
+              student acquisition approach that fits your goals.
             </p>
 
             <div className="space-y-4">
@@ -131,7 +130,7 @@ function ContactForm() {
                 <div>
                   <p className="font-semibold text-lg">Transparent partnership</p>
                   <p className="text-blackout/65 text-sm">
-                    No exaggerated claims — honest guidance from sector specialists
+                    No exaggerated claims: honest guidance from sector specialists
                   </p>
                 </div>
               </div>
@@ -279,10 +278,10 @@ function ContactForm() {
               <div className="bg-light-grey rounded-lg p-4 mb-6">
                 <p className="text-sm text-muted-foreground mb-2">Prefer email?</p>
                 <a
-                  href="mailto:hello@markora.com.au"
+                  href="mailto:support@markora.com.au"
                   className="text-horizon font-semibold hover:underline"
                 >
-                  hello@markora.com.au
+                  support@markora.com.au
                 </a>
               </div>
 
@@ -326,10 +325,10 @@ function ContactForm() {
               <p className="text-muted-foreground mb-6">{errorMessage}</p>
 
               <a
-                href="mailto:hello@markora.com.au"
+                href="mailto:support@markora.com.au"
                 className="inline-block bg-horizon text-white px-6 py-3 rounded-lg font-semibold hover:bg-oceanic transition-colors"
               >
-                Email hello@markora.com.au
+                Email support@markora.com.au
               </a>
             </motion.div>
           </motion.div>

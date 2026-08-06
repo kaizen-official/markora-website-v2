@@ -14,25 +14,25 @@ const REASONS = [
     icon: IconChartArrows,
     title: "Own your pipeline",
     description:
-      "Build enquiry systems that belong to your institution — not borrowed from agents or aggregators who control your access to students.",
+      "Build enquiry systems that belong to your institution, not agents or aggregators who control access to students.",
   },
   {
     icon: IconUsers,
     title: "Direct relationships",
     description:
-      "Connect with prospective students through your own brand voice, creating trust and clarity from first enquiry to enrolment.",
+      "Connect with prospective students through your own brand voice, from first enquiry through to enrolment.",
   },
   {
     icon: IconRoute,
     title: "Reduce intermediaries",
     description:
-      "Move away from commission-heavy models toward sustainable acquisition channels that protect your margins and reputation.",
+      "Move away from commission-heavy models toward acquisition channels that protect your margins and reputation.",
   },
   {
     icon: IconPlant,
     title: "Sustainable growth",
     description:
-      "Develop long-term marketing foundations that compound over time — not short campaigns that reset every intake period.",
+      "Develop marketing foundations that compound over time, not short campaigns that reset every intake.",
   },
 ];
 
@@ -41,7 +41,7 @@ function WhyUS() {
   const isInView = useInView(sectionRef, { once: true, margin: "-80px" });
 
   return (
-    <section ref={sectionRef} className="relative py-20 lg:py-28 overflow-hidden">
+    <section ref={sectionRef} className="relative py-16 lg:py-20 overflow-hidden">
       <div className="absolute top-0 right-0 w-80 h-80 bg-horizon/5 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-64 h-64 bg-tailwind/5 rounded-full blur-3xl pointer-events-none" />
 
@@ -50,15 +50,14 @@ function WhyUS() {
           initial={{ opacity: 0, y: 24 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6 }}
-          className="text-center max-w-2xl mx-auto mb-14"
+          className="text-center max-w-2xl mx-auto mb-12"
         >
           <h2 className="text-4xl md:text-5xl font-bold text-oceanic mb-4">
             Why education providers{" "}
             <span className="text-horizon">choose Markora</span>
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed">
-            We partner with institutions that want clarity, control, and credible growth —
-            not another agency promising overnight results.
+            We partner with institutions that want clarity, control, and credible growth.
           </p>
         </motion.div>
 

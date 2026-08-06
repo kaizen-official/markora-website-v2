@@ -14,7 +14,7 @@ export const metadata = {
         url: 'https://markora.com.au/hero-2.jpg',
         width: 1200,
         height: 630,
-        alt: 'Privacy Policy — Markora',
+        alt: 'Privacy Policy - Markora',
       },
     ],
     locale: 'en_AU',

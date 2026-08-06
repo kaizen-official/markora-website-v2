@@ -1,11 +1,11 @@
 import AboutPageClient from './aboutClient'
 
 export const metadata = {
-  title: 'About Markora — Growth Marketing for Education Providers',
-  description: 'Learn about Markora — a growth marketing and student acquisition partner helping universities, colleges, RTOs, and training organisations across Australia build direct enquiry pipelines.',
+  title: 'About Markora - Growth Marketing for Education Providers',
+  description: 'Learn about Markora - a growth marketing and student acquisition partner helping universities, colleges, RTOs, and training organisations across Australia build direct enquiry pipelines.',
   keywords: 'about Markora, education marketing Australia, student acquisition partner, university marketing, RTO growth, Build Your Market',
   openGraph: {
-    title: 'About Markora — Growth Marketing for Education Providers',
+    title: 'About Markora - Growth Marketing for Education Providers',
     description: 'Markora helps education providers generate direct student enquiries through ethical, data-driven marketing. Learn about our mission, values, and approach.',
     url: 'https://markora.com.au/about',
     siteName: 'Markora',
@@ -22,7 +22,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Markora — Growth Marketing for Education Providers',
+    title: 'About Markora - Growth Marketing for Education Providers',
     description: 'Markora helps education providers generate direct student enquiries through ethical, data-driven marketing.',
     images: ['https://markora.com.au/hero-2.jpg'],
   },

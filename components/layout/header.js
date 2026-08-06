@@ -54,7 +54,7 @@ function Header() {
     const navLinks = [
         { key: 'about', href: '/about', label: 'About' },
         { key: 'services', href: '/services', label: 'Services' },
-        { key: 'process', href: '/#process', label: 'Process' },
+        { key: 'process', href: '/process', label: 'Process' },
         { key: 'contact', href: '/contact', label: 'Contact' },
     ];
 
@@ -81,13 +81,13 @@ function Header() {
                 form.reset()
             } else {
                 console.error('Form submission failed:', result.error)
-                setErrorMessage('Failed to submit your enquiry. Please try again or email hello@markora.com.au.')
+                setErrorMessage('Failed to submit your enquiry. Please try again or email support@markora.com.au.')
                 setShowError(true)
                 setIsSubmitting(false)
             }
         } catch (error) {
             console.error('Error:', error)
-            setErrorMessage('Something went wrong. Please try again or email hello@markora.com.au.')
+            setErrorMessage('Something went wrong. Please try again or email support@markora.com.au.')
             setShowError(true)
             setIsSubmitting(false)
         }
@@ -116,7 +116,7 @@ function Header() {
                 className='fixed top-0 left-0 right-0 hidden lg:flex flex-row justify-around mx-auto py-3 items-center rounded-b-2xl z-50 bg-blackout'
             >
                 <div>
-                    <Link href="/" title="Markora — Home">
+                    <Link href="/" title="Markora - Home">
                         <img src="/logo.png" alt="Markora logo" className='w-50' />
                     </Link>
                 </div>
@@ -187,7 +187,7 @@ function Header() {
                 className='fixed top-0 left-0 right-0 bg-blackout flex lg:hidden flex-col max-w-[calc(100vw-2rem)] mx-auto mt-4 rounded-xl shadow-2xl z-50'
             >
                 <div className='flex flex-row justify-between items-center px-4 py-4'>
-                    <Link href="/" title="Markora — Home">
+                    <Link href="/" title="Markora - Home">
                         <img src="/logo.png" alt="Markora logo" className='w-55' />
                     </Link>
 
@@ -224,10 +224,10 @@ function Header() {
 
                                 <div className='flex flex-col gap-3 mt-6'>
                                     <Link
-                                        href="mailto:hello@markora.com.au"
+                                        href="mailto:support@markora.com.au"
                                         className='text-center border border-light-grey rounded-md px-4 py-3 text-lg text-oceanic'
                                     >
-                                        hello@markora.com.au
+                                        support@markora.com.au
                                     </Link>
 
                                     <button

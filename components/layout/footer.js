@@ -16,7 +16,7 @@ function Footer() {
         {/* Email Floating Button */}
         <div className="hidden md:block fixed bottom-4 right-4 z-100">
           <motion.a
-            href="mailto:hello@markora.com.au"
+            href="mailto:support@markora.com.au"
             title="Email Markora"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
@@ -33,11 +33,11 @@ function Footer() {
           <div>
             <img src="/logo.png" alt="Markora logo" className='w-60 mb-4 brightness-0 invert' />
             <p className='text-blackout/70 text-sm mb-4 leading-relaxed'>
-              Growth marketing and student acquisition for education providers across Australia. Build Your Market — own your pipeline, strengthen your brand, and grow sustainably.
+              Growth marketing and student acquisition for education providers across Australia. Build Your Market: own your pipeline, strengthen your brand, and grow sustainably.
             </p>
             <div className='flex gap-4'>
               <motion.a
-                href="mailto:hello@markora.com.au"
+                href="mailto:support@markora.com.au"
                 title="Email Markora"
                 whileHover={{ scale: 1.1, y: -2 }}
                 whileTap={{ scale: 0.95 }}
@@ -55,7 +55,7 @@ function Footer() {
               <li><Link href="/" className='text-blackout/70 hover:text-blackout transition-colors'>Home</Link></li>
               <li><Link href="/about" className='text-blackout/70 hover:text-blackout transition-colors'>About</Link></li>
               <li><Link href="/services" className='text-blackout/70 hover:text-blackout transition-colors'>Services</Link></li>
-              <li><Link href="/#process" className='text-blackout/70 hover:text-blackout transition-colors'>Process</Link></li>
+              <li><Link href="/process" className='text-blackout/70 hover:text-blackout transition-colors'>Process</Link></li>
               <li><Link href="/contact" className='text-blackout/70 hover:text-blackout transition-colors'>Contact</Link></li>
             </ul>
           </div>
@@ -75,11 +75,11 @@ function Footer() {
           <div>
             <h3 className='text-lg font-semibold mb-4'>Process</h3>
             <ul className='space-y-2'>
-              <li><Link href="/#process" className='text-blackout/70 hover:text-blackout transition-colors'>Discover</Link></li>
-              <li><Link href="/#process" className='text-blackout/70 hover:text-blackout transition-colors'>Strategize</Link></li>
-              <li><Link href="/#process" className='text-blackout/70 hover:text-blackout transition-colors'>Launch</Link></li>
-              <li><Link href="/#process" className='text-blackout/70 hover:text-blackout transition-colors'>Optimise</Link></li>
-              <li><Link href="/#process" className='text-blackout/70 hover:text-blackout transition-colors'>Grow</Link></li>
+              <li><Link href="/process" className='text-blackout/70 hover:text-blackout transition-colors'>Discover</Link></li>
+              <li><Link href="/process" className='text-blackout/70 hover:text-blackout transition-colors'>Strategize</Link></li>
+              <li><Link href="/process" className='text-blackout/70 hover:text-blackout transition-colors'>Launch</Link></li>
+              <li><Link href="/process" className='text-blackout/70 hover:text-blackout transition-colors'>Optimise</Link></li>
+              <li><Link href="/process" className='text-blackout/70 hover:text-blackout transition-colors'>Grow</Link></li>
             </ul>
           </div>
 
@@ -95,8 +95,8 @@ function Footer() {
               </li>
               <li className='flex items-center gap-3'>
                 <MdEmail size={20} className='text-tailwind shrink-0' />
-                <a href="mailto:hello@markora.com.au" className='text-[15px] text-blackout/70 hover:text-blackout transition-colors break-all'>
-                  hello@markora.com.au
+                <a href="mailto:support@markora.com.au" className='text-[15px] text-blackout/70 hover:text-blackout transition-colors break-all'>
+                  support@markora.com.au
                 </a>
               </li>
             </ul>

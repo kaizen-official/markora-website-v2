@@ -34,7 +34,7 @@ function MissionVision() {
             <h3 className="text-2xl font-bold text-oceanic mb-4">Our Mission</h3>
             <p className="text-muted-foreground leading-relaxed">
               To help education providers across Australia build direct student acquisition
-              systems — through ethical marketing, strong branding, and digital growth that
+              systems: through ethical marketing, strong branding, and digital growth that
               puts institutions in control of their own enquiry pipeline.
             </p>
             <p className="text-muted-foreground leading-relaxed mt-4">
@@ -55,7 +55,7 @@ function MissionVision() {
               <h3 className="text-2xl font-bold mb-4">Our Vision</h3>
               <p className="text-blackout/75 leading-relaxed">
                 A future where Australian education providers grow through direct
-                relationships with students — supported by marketing partners who understand
+                relationships with students: supported by marketing partners who understand
                 the sector, respect its standards, and invest in long-term outcomes.
               </p>
               <p className="text-blackout/75 leading-relaxed mt-4">

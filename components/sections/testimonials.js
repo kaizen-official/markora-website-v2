@@ -10,7 +10,7 @@ const TESTIMONIALS = [
     name: "Sarah Mitchell",
     role: "Director of Admissions",
     content:
-      "Markora helped us rethink how we attract students. The focus on direct enquiries rather than agent dependency gave our team real visibility into what was working — and the confidence to invest in our own brand.",
+      "Markora helped us rethink how we attract students. Focusing on direct enquiries rather than agent dependency gave our team real visibility into what was working.",
     rating: 5,
     initials: "SM",
     company: "Regional College of Applied Sciences",
@@ -19,7 +19,7 @@ const TESTIMONIALS = [
     name: "James Okafor",
     role: "Marketing Manager",
     content:
-      "What stood out was their understanding of the education sector. They did not treat us like a generic client — every recommendation was grounded in how students actually discover and evaluate courses in Australia.",
+      "What stood out was their understanding of education. Every recommendation was grounded in how students actually discover and evaluate courses in Australia.",
     rating: 5,
     initials: "JO",
     company: "Pacific Training Institute",
@@ -28,7 +28,7 @@ const TESTIMONIALS = [
     name: "Helen Tran",
     role: "Head of Enrolments",
     content:
-      "The discovery process was thorough and honest. We came away with a clear roadmap, not a glossy pitch deck. Six months in, our enquiry quality has improved and our admissions team finally has a pipeline they can work with.",
+      "The discovery process was thorough and honest. We came away with a clear roadmap, not a glossy pitch deck. Enquiry quality has improved and our team finally has a pipeline they can work with.",
     rating: 5,
     initials: "HT",
     company: "Southern Cross RTO",
@@ -37,7 +37,7 @@ const TESTIMONIALS = [
     name: "David Chen",
     role: "Deputy Principal",
     content:
-      "We were cautious about moving away from agent-led recruitment. Markora showed us a measured path — building our digital presence first, then scaling what converted. It felt like a partnership, not a sales exercise.",
+      "We were cautious about moving away from agent-led recruitment. Markora showed us a measured path: build digital presence first, then scale what converted.",
     rating: 5,
     initials: "DC",
     company: "Eastern Metropolitan College",
@@ -46,7 +46,7 @@ const TESTIMONIALS = [
     name: "Rachel Bowden",
     role: "Director of Marketing",
     content:
-      "Their brand work gave us consistency we had been missing for years. Prospective students now encounter the same message whether they find us through search, social, or an open day — and that coherence shows in our enquiry conversations.",
+      "Their brand work gave us consistency we had been missing for years. Prospective students now encounter the same message across search, social, and open days.",
     rating: 5,
     initials: "RB",
     company: "Harbour Education Group",
@@ -55,7 +55,7 @@ const TESTIMONIALS = [
     name: "Michael Torres",
     role: "CEO",
     content:
-      "Markora understands that growth for an RTO is not about volume alone — it is about sustainable, compliant acquisition. They helped us build systems that scale without compromising the standards our regulators expect.",
+      "Markora understands that growth for an RTO is not about volume alone. They helped us build systems that scale without compromising the standards our regulators expect.",
     rating: 5,
     initials: "MT",
     company: "National Skills Academy",

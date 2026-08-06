@@ -1,11 +1,11 @@
 import ContactPageClient from './contactClient'
 
 export const metadata = {
-  title: 'Contact Markora — Book a Discovery Call',
+  title: 'Contact Markora - Book a Discovery Call',
   description: 'Get in touch with Markora to discuss student acquisition, brand strategy, and digital growth for your education institution. Book a discovery call today.',
-  keywords: 'contact Markora, education marketing enquiry, discovery call, student acquisition consultation, hello@markora.com.au',
+  keywords: 'contact Markora, education marketing enquiry, discovery call, student acquisition consultation, support@markora.com.au',
   openGraph: {
-    title: 'Contact Markora — Book a Discovery Call',
+    title: 'Contact Markora - Book a Discovery Call',
     description: 'Get in touch with Markora to discuss student acquisition and growth marketing for your education institution.',
     url: 'https://markora.com.au/contact',
     siteName: 'Markora',
@@ -22,7 +22,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Contact Markora — Book a Discovery Call',
+    title: 'Contact Markora - Book a Discovery Call',
     description: 'Get in touch with Markora to discuss student acquisition and growth marketing for your education institution.',
     images: ['https://markora.com.au/hero-2.jpg'],
   },

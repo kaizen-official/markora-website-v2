@@ -5,6 +5,7 @@ import React from 'react'
 import { motion } from 'motion/react'
 import { IconHome, IconChevronRight, IconUsers, IconPalette, IconChartBar, IconHeartHandshake } from '@tabler/icons-react'
 import Link from 'next/link'
+import Testimonials from '@/components/sections/testimonials'
 
 const services = [
   {
@@ -14,7 +15,7 @@ const services = [
     title: 'Student Acquisition',
     image: '/hero-1.jpg',
     summary: 'Direct enquiry systems tailored to your courses, intake cycles, and target markets.',
-    description: 'We design and implement student acquisition systems that generate qualified enquiries directly to your institution. From landing pages and enquiry funnels to lead nurturing workflows, every element is built around your courses, intake calendars, and target demographics — not generic templates.',
+    description: 'We design and implement student acquisition systems that generate qualified enquiries directly to your institution. From landing pages and enquiry funnels to lead nurturing workflows, every element is built around your courses, intake calendars, and target demographics: not generic templates.',
     highlights: [
       'Enquiry funnel design aligned to intake cycles',
       'Lead qualification and routing to your admissions team',
@@ -29,7 +30,7 @@ const services = [
     title: 'Brand Strategy',
     image: '/hero-2.jpg',
     summary: 'Position your institution with clarity, credibility, and a narrative that resonates.',
-    description: 'Your brand is how prospective students and partners perceive your institution before they ever enquire. We help you define positioning, refine messaging, and build a consistent identity across every touchpoint — so your marketing speaks with authority and authenticity.',
+    description: 'Your brand is how prospective students and partners perceive your institution before they ever enquire. We help you define positioning, refine messaging, and build a consistent identity across every touchpoint: so your marketing speaks with authority and authenticity.',
     highlights: [
       'Institutional positioning and value proposition',
       'Messaging frameworks for courses and audiences',
@@ -44,7 +45,7 @@ const services = [
     title: 'Digital Growth',
     image: '/hero-3.jpg',
     summary: 'Search, social, and content channels that drive sustained visibility and measurable enquiries.',
-    description: 'Digital channels are where prospective students discover and evaluate education providers. We build integrated digital strategies — spanning search, social, content, and paid media — designed to increase visibility, drive qualified traffic, and convert interest into enquiries your team can action.',
+    description: 'Digital channels are where prospective students discover and evaluate education providers. We build integrated digital strategies: spanning search, social, content, and paid media: designed to increase visibility, drive qualified traffic, and convert interest into enquiries your team can action.',
     highlights: [
       'Search engine optimisation for course discovery',
       'Paid media campaigns with clear ROI focus',
@@ -58,8 +59,8 @@ const services = [
     code: '04',
     title: 'Partnerships',
     image: '/hero-4.jpg',
-    summary: 'Collaborative growth models aligned to your enrolment goals — transparent and ethical.',
-    description: 'Not every institution needs the same engagement model. We offer flexible partnership structures — from project-based campaigns to ongoing retainer relationships — always with transparency about scope, costs, and expected outcomes. Our goal is long-term alignment, not short-term transactions.',
+    summary: 'Collaborative growth models aligned to your enrolment goals: transparent and ethical.',
+    description: 'Not every institution needs the same engagement model. We offer flexible partnership structures: from project-based campaigns to ongoing retainer relationships: always with transparency about scope, costs, and expected outcomes. Our goal is long-term alignment, not short-term transactions.',
     highlights: [
       'Flexible engagement models to suit your stage and budget',
       'Transparent reporting and shared accountability',
@@ -107,7 +108,7 @@ function ServicesPage() {
               Our <span className='text-tailwind'>Services</span>
             </h1>
             <p className='text-xl md:text-2xl text-blackout/80 max-w-3xl mx-auto leading-relaxed'>
-              Growth marketing capabilities for universities, colleges, RTOs, and training organisations — designed to build direct student pipelines you own.
+              Growth marketing capabilities for universities, colleges, RTOs, and training organisations: designed to build direct student pipelines you own.
             </p>
           </motion.div>
         </div>
@@ -189,6 +190,8 @@ function ServicesPage() {
         );
       })}
 
+      <Testimonials />
+
       {/* CTA Section */}
       <section className='py-10'>
         <div className='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>
@@ -206,7 +209,7 @@ function ServicesPage() {
                 Not sure where to start?
               </h2>
               <p className='text-xl text-blackout/80 mb-8 max-w-2xl mx-auto'>
-                Book a discovery call and we&apos;ll help you identify the right mix of services for your institution&apos;s goals.
+                Book a discovery call and we will help you identify the right mix of services for your institution.
               </p>
               <div className='flex flex-col sm:flex-row gap-4 justify-center'>
                 <Link
@@ -217,7 +220,7 @@ function ServicesPage() {
                   Book a Discovery Call
                 </Link>
                 <Link
-                  href='/#process'
+                  href='/process'
                   title="View our process"
                   className='inline-block bg-transparent border-2 border-blackout text-blackout px-8 py-4 rounded-lg font-semibold hover:bg-blackout hover:text-oceanic transition-all duration-300'
                 >

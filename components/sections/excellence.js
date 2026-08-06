@@ -8,7 +8,7 @@ const STEPS = [
     number: "01",
     title: "Discover",
     description:
-      "We begin by understanding your institution — courses, markets, enrolment goals, and the channels you rely on today.",
+      "We begin by understanding your institution - courses, markets, enrolment goals, and the channels you rely on today.",
   },
   {
     number: "02",
@@ -20,13 +20,13 @@ const STEPS = [
     number: "03",
     title: "Launch",
     description:
-      "Campaigns, content, and enquiry pathways go live with clear ownership — your team stays informed at every stage.",
+      "Campaigns, content, and enquiry pathways go live with clear ownership - your team stays informed at every stage.",
   },
   {
     number: "04",
     title: "Optimise",
     description:
-      "We review enquiry quality, channel performance, and messaging — refining what works and adjusting what does not.",
+      "We review enquiry quality, channel performance, and messaging - refining what works and adjusting what does not.",
   },
   {
     number: "05",
@@ -60,7 +60,7 @@ export function ConstructionExcellence() {
             <span className="text-tailwind">education providers</span>
           </h2>
           <p className="text-blackout/70 text-lg leading-relaxed">
-            A clear, collaborative path from first conversation to long-term growth —
+            A clear, collaborative path from first conversation to long-term growth -
             built for institutions, not generic marketing playbooks.
           </p>
         </motion.div>

@@ -47,6 +47,10 @@ export default function NotFound() {
                 Services
               </Link>
               <span className='text-muted-foreground/40'>|</span>
+              <Link href='/process' className='text-horizon hover:text-tailwind font-medium'>
+                Process
+              </Link>
+              <span className='text-muted-foreground/40'>|</span>
               <Link href='/contact' className='text-horizon hover:text-tailwind font-medium'>
                 Contact
               </Link>

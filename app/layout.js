@@ -28,7 +28,7 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL("https://markora.com.au"),
   title: {
-    default: "Markora | Build Your Market — Student Acquisition for Education Providers",
+    default: "Markora | Build Your Market: Student Acquisition for Education Providers",
     template: "%s | Markora",
   },
   description:
@@ -56,7 +56,7 @@ export const metadata = {
     locale: "en_AU",
     url: "https://markora.com.au",
     siteName: "Markora",
-    title: "Markora — Build Your Market.",
+    title: "Markora: Build Your Market.",
     description:
       "Own your student pipeline. Build direct relationships. Grow without intermediaries.",
     images: [
@@ -70,7 +70,7 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Markora — Build Your Market.",
+    title: "Markora: Build Your Market.",
     description:
       "Direct student acquisition systems for education providers across Australia.",
     images: ["/mockup-hero.png"],
@@ -101,7 +101,7 @@ export default function RootLayout({ children }) {
     logo: "https://markora.com.au/logo.png",
     description:
       "MARKORA helps education providers build direct student acquisition systems that generate qualified enquiries and sustainable institutional growth.",
-    email: "hello@markora.com.au",
+    email: "support@markora.com.au",
     address: {
       "@type": "PostalAddress",
       addressCountry: "AU",

@@ -117,7 +117,7 @@ function FloatCta() {
 
           <div className="w-1/2 bg-white flex">
             <Link
-              href="mailto:hello@markora.com.au"
+              href="mailto:support@markora.com.au"
               title="Email Markora"
               className="w-1/2 flex items-center justify-center hover:bg-light-grey transition-colors"
             >
@@ -296,10 +296,10 @@ function FloatCta() {
               <p className="text-muted-foreground mb-6">{errorMessage}</p>
 
               <a
-                href="mailto:hello@markora.com.au"
+                href="mailto:support@markora.com.au"
                 className="inline-block bg-horizon text-blackout px-6 py-3 rounded-lg font-semibold hover:bg-oceanic transition-colors"
               >
-                Email hello@markora.com.au
+                Email support@markora.com.au
               </a>
             </motion.div>
           </motion.div>

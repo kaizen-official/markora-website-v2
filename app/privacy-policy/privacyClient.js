@@ -71,7 +71,7 @@ function PrivacyPage() {
                 </p>
                 <ul className="list-disc list-inside space-y-1 text-muted-foreground">
                   <li>
-                    Contact details: name, email address, phone number, institution name (when voluntarily provided — for enquiries, services, or consultation bookings).
+                    Contact details: name, email address, phone number, institution name (when voluntarily provided - for enquiries, services, or consultation bookings).
                   </li>
                   <li>
                     Transactional data: details about services you request or engagement with Markora (if applicable).
@@ -149,7 +149,7 @@ function PrivacyPage() {
             <div className="p-6 bg-white rounded-2xl shadow border border-light-grey/50">
               <h2 className="text-2xl font-bold mb-4 text-oceanic">6. International Data Transfers</h2>
               <p className="text-muted-foreground">
-                If your data is transferred internationally, we ensure appropriate protections — such as standard contractual clauses — are in place to maintain security and compliance with applicable Australian privacy legislation.
+                If your data is transferred internationally, we ensure appropriate protections - such as standard contractual clauses - are in place to maintain security and compliance with applicable Australian privacy legislation.
               </p>
             </div>
           </motion.div>
@@ -205,7 +205,7 @@ function PrivacyPage() {
                   <span className="font-semibold text-oceanic">Company:</span> Markora
                 </li>
                 <li>
-                  <span className="font-semibold text-oceanic">Email:</span> hello@markora.com.au
+                  <span className="font-semibold text-oceanic">Email:</span> support@markora.com.au
                 </li>
                 <li>
                   <span className="font-semibold text-oceanic">Location:</span> Australia

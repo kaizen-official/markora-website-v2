@@ -51,7 +51,7 @@ function Clients() {
       </div>
 
       <p className="text-center text-xs text-muted-foreground mt-8 max-w-lg mx-auto px-4">
-        Representative partner categories. Institution names shown for illustration —
+        Representative partner categories. Institution names shown for illustration -
         not a searchable course or provider directory.
       </p>
     </section>

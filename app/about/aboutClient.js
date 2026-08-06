@@ -11,7 +11,7 @@ function AboutPage() {
     {
       icon: IconTarget,
       title: "Strategic Focus",
-      description: "Every campaign, channel, and message is aligned to your enrolment goals — not generic marketing metrics that don't translate to qualified enquiries."
+      description: "Every campaign, channel, and message is aligned to your enrolment goals: not generic marketing metrics that don't translate to qualified enquiries."
     },
     {
       icon: IconUsers,
@@ -26,24 +26,24 @@ function AboutPage() {
     {
       icon: IconHeart,
       title: "Provider-First",
-      description: "Our audience is education providers — universities, colleges, RTOs, and training organisations — not students browsing courses."
+      description: "Our audience is education providers: universities, colleges, RTOs, and training organisations: not students browsing courses."
     },
     {
       icon: IconRocket,
       title: "Data-Driven Growth",
-      description: "We measure what matters: enquiry quality, conversion pathways, and channel performance — refining continuously for better outcomes."
+      description: "We measure what matters: enquiry quality, conversion pathways, and channel performance: refining continuously for better outcomes."
     },
     {
       icon: IconBulb,
       title: "Sustainable Systems",
-      description: "We build acquisition infrastructure you own — reducing dependence on commission-based intermediaries over time."
+      description: "We build acquisition infrastructure you own: reducing dependence on commission-based intermediaries over time."
     }
   ];
 
   const pillars = [
     {
       title: "Own Your Pipeline",
-      description: "Build direct enquiry channels that belong to your institution — not agents or aggregators."
+      description: "Build direct enquiry channels that belong to your institution: not agents or aggregators."
     },
     {
       title: "Direct Relationships",
@@ -55,7 +55,7 @@ function AboutPage() {
     },
     {
       title: "Sustainable Growth",
-      description: "Create long-term marketing systems that compound — stronger brand, steadier enquiries, lasting value."
+      description: "Create long-term marketing systems that compound: stronger brand, steadier enquiries, lasting value."
     }
   ];
 
@@ -66,7 +66,7 @@ function AboutPage() {
         <div className='absolute inset-0'>
           <img
             src="/hero-2.jpg"
-            alt="Markora — about us"
+            alt="Markora: about us"
             className='w-full h-full object-cover'
           />
           <div className='absolute inset-0 bg-oceanic/75'></div>
@@ -96,7 +96,7 @@ function AboutPage() {
               About <span className='text-tailwind'>Markora</span>
             </h1>
             <p className='text-xl md:text-2xl text-blackout/80 max-w-3xl mx-auto leading-relaxed'>
-              Expert growth partners for education providers — helping institutions build direct student acquisition systems across Australia.
+              Expert growth partners for education providers. We help institutions build direct student acquisition systems across Australia.
             </p>
           </motion.div>
         </div>
@@ -118,13 +118,13 @@ function AboutPage() {
               </h2>
               <div className='w-20 h-1 bg-tailwind mb-6'></div>
               <p className='text-lg text-muted-foreground mb-4 leading-relaxed'>
-                Markora was founded with a clear purpose: help education providers across Australia generate direct student enquiries through ethical, data-driven marketing. We saw institutions relying heavily on commission-based intermediaries — and knew there was a better way to build sustainable enrolment pipelines.
+                Markora was founded to help education providers across Australia generate direct student enquiries through ethical, data-driven marketing. Too many institutions were relying on commission-based intermediaries. We knew there was a better way to build sustainable enrolment pipelines.
               </p>
               <p className='text-lg text-muted-foreground mb-4 leading-relaxed'>
-                Today we partner with universities, colleges, RTOs, and training organisations to design acquisition systems tailored to their courses, markets, and intake cycles. From brand strategy to digital campaigns, we bring the expertise of marketers who understand education — not generic agency playbooks.
+                Today we partner with universities, colleges, RTOs, and training organisations to design acquisition systems tailored to their courses, markets, and intake cycles. From brand strategy to digital campaigns, we bring education-specific expertise, not generic agency playbooks.
               </p>
               <p className='text-lg text-muted-foreground leading-relaxed'>
-                Our slogan, Build Your Market, reflects what we stand for: helping institutions own their pipeline, strengthen their brand, and grow on their own terms.
+                Build Your Market reflects what we stand for: helping institutions own their pipeline, strengthen their brand, and grow on their own terms.
               </p>
             </motion.div>
 
@@ -172,7 +172,7 @@ function AboutPage() {
               </div>
               <h3 className='text-2xl font-bold text-oceanic mb-4'>Our Mission</h3>
               <p className='text-muted-foreground leading-relaxed'>
-                To help education providers generate direct student enquiries through strategic marketing, branding, and digital growth — reducing reliance on commission-based intermediaries while strengthening institutional brands for the long term.
+                To help education providers generate direct student enquiries through strategic marketing, branding, and digital growth. We reduce reliance on commission-based intermediaries while strengthening institutional brands for the long term.
               </p>
             </motion.div>
 
@@ -187,7 +187,7 @@ function AboutPage() {
               </div>
               <h3 className='text-2xl font-bold text-oceanic mb-4'>Our Vision</h3>
               <p className='text-muted-foreground leading-relaxed'>
-                To be the trusted growth partner for education providers across Australia — recognised for ethical practice, measurable results, and the ability to build acquisition systems that institutions truly own.
+                To be the trusted growth partner for education providers across Australia, recognised for ethical practice, measurable results, and acquisition systems that institutions truly own.
               </p>
             </motion.div>
           </div>
@@ -207,7 +207,7 @@ function AboutPage() {
               Our Core <span className='text-horizon'>Values</span>
             </h2>
             <p className='text-lg text-muted-foreground max-w-3xl mx-auto'>
-              The principles that guide how we partner with education providers — as experts, educators, and long-term allies.
+              The principles that guide how we partner with education providers: as experts, educators, and long-term allies.
             </p>
           </motion.div>
 
